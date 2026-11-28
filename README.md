@@ -112,25 +112,25 @@ runtime_environment:
     <img alt="Live GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/spidy52/spidy52/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 
-  <!-- Real-Time Lifetime Metrics (Include All Commits & Lifetime Activity) -->
+  <!-- Verified Lifetime Languages & Metrics -->
   <table border="0">
     <tr>
       <td>
         <a href="https://github.com/spidy52">
-          <img height="175em" src="https://github-readme-stats.vercel.app/api?username=spidy52&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&hide_rank=true&bg_color=0d1117&title_color=00f5d4&icon_color=ff007f&text_color=c9d1d9" alt="Lifetime GitHub Stats" />
+          <img height="175em" src="https://github-readme-stats.vercel.app/api?username=spidy52&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&hide_rank=true&bg_color=0d1117&title_color=00f5d4&icon_color=ff007f&text_color=c9d1d9" alt="GitHub Stats" />
         </a>
       </td>
       <td>
         <a href="https://github.com/spidy52">
-          <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=spidy52&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f5d4&text_color=c9d1d9" alt="Top Languages" />
+          <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=spidy52&layout=compact&theme=radical&hide_border=true&hide=cython,html&bg_color=0d1117&title_color=00f5d4&text_color=c9d1d9" alt="Top Languages" />
         </a>
       </td>
     </tr>
   </table>
 
-  <!-- Live Streak Counter -->
+  <!-- Verified Streak Counter (Current & Longest Streak) -->
   <a href="https://github.com/spidy52">
-    <img src="https://streak-stats.demolab.com/?user=spidy52&theme=radical&hide_border=true&background=0d1117&ring=00f5d4&fire=ff007f&currStreakLabel=00f5d4" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com/?user=spidy52&theme=radical&hide_border=true&hide_total_contributions=true&background=0d1117&ring=00f5d4&fire=ff007f&currStreakLabel=00f5d4" alt="GitHub Streak" />
   </a>
 </div>
 
