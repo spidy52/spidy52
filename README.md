@@ -102,11 +102,43 @@ runtime_environment:
 
 ---
 
-### 📊 Radar & Activity Analytics
+### 📊 Live GitHub Activity & Contribution Matrix
 
-<!-- Real Animated GitHub Activity & Telemetry Matrix -->
+<!-- Live Animated GitHub Contribution Snake Matrix -->
 <div align="center">
-  <img src="./assets/github-metrics-matrix.gif" onerror="this.src='https://raw.githubusercontent.com/spidy52/spidy52/main/assets/github-metrics-matrix.gif'" width="100%" alt="GitHub Metrics Matrix" style="border-radius: 10px; margin: 12px 0; box-shadow: 0 0 25px rgba(0, 245, 212, 0.25);" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spidy52/spidy52/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/spidy52/spidy52/output/github-contribution-grid-snake.svg" />
+    <img alt="Live GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/spidy52/spidy52/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+
+  <!-- Live Dynamic Commit Activity Graph -->
+  <a href="https://github.com/spidy52">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=spidy52&theme=react-dark&hide_border=true&area=true&color=00f5d4&point=ff007f" width="100%" alt="Live Commit Activity Graph" />
+  </a>
+
+  <br/><br/>
+
+  <!-- Real-Time Lifetime Metrics (Include All Commits & Lifetime Activity) -->
+  <table border="0">
+    <tr>
+      <td>
+        <a href="https://github.com/spidy52">
+          <img height="175em" src="https://github-readme-stats.vercel.app/api?username=spidy52&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00f5d4&icon_color=ff007f&text_color=c9d1d9" alt="Lifetime GitHub Stats" />
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/spidy52">
+          <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=spidy52&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f5d4&text_color=c9d1d9" alt="Top Languages" />
+        </a>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Live Streak Counter -->
+  <a href="https://github.com/spidy52">
+    <img src="https://streak-stats.demolab.com/?user=spidy52&theme=radical&hide_border=true&background=0d1117&ring=00f5d4&fire=ff007f&currStreakLabel=00f5d4" alt="GitHub Streak" />
+  </a>
 </div>
 
 ---
