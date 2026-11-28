@@ -112,19 +112,12 @@ runtime_environment:
     <img alt="Live GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/spidy52/spidy52/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 
-  <!-- Live Dynamic Commit Activity Graph -->
-  <a href="https://github.com/spidy52">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=spidy52&theme=react-dark&hide_border=true&area=true&color=00f5d4&point=ff007f" width="100%" alt="Live Commit Activity Graph" />
-  </a>
-
-  <br/><br/>
-
   <!-- Real-Time Lifetime Metrics (Include All Commits & Lifetime Activity) -->
   <table border="0">
     <tr>
       <td>
         <a href="https://github.com/spidy52">
-          <img height="175em" src="https://github-readme-stats.vercel.app/api?username=spidy52&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00f5d4&icon_color=ff007f&text_color=c9d1d9" alt="Lifetime GitHub Stats" />
+          <img height="175em" src="https://github-readme-stats.vercel.app/api?username=spidy52&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&hide_rank=true&bg_color=0d1117&title_color=00f5d4&icon_color=ff007f&text_color=c9d1d9" alt="Lifetime GitHub Stats" />
         </a>
       </td>
       <td>
