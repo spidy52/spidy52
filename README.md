@@ -23,7 +23,7 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="48%" valign="top">
 
 ```yaml
 developer:
@@ -37,29 +37,26 @@ developer:
 craft:
   focus: Autonomous AI Agents · Web + ML · Open Source
   core_stack: Python · PyTorch · TypeScript · React · FastAPI
-  directive:
-    motto: "With great code comes great scalability." ✨
-    mission: "Bridging human curiosity with autonomous artificial intelligence"
+  motto: "With great code comes great scalability." ✨
 
 specializations:
   autonomous_ai_agents:
     - Multi-Agent Orchestration & Cognitive Tool-Calling
     - Autonomous Reasoning Loops & Memory Architectures
-    - Agentic Workflows (Engineering Next-Gen Digital Agents)
   machine_learning_and_rag:
     - Dense Vector Search & Document-Based RAG Pipelines
     - Acoustic Signal Intelligence & Edge-AI Inference
   fullstack_and_systems:
     - Reactive Web + ML Integration (TypeScript · Next.js · Python)
-    - High-Concurrency WebSockets & Real-Time Telemetry
+    - High-Concurrency WebSockets & Telemetry
 
 runtime_environment:
   fuel: "Endless boiling black coffee ☕ // Deep Work"
-  optimal_hours: "00:00 - 05:00 // When the world sleeps and code flows ⚡"
+  optimal_hours: "00:00 - 05:00 // When code flows ⚡"
 ```
 
 </td>
-<td width="42%" align="center" valign="middle">
+<td width="52%" align="center" valign="middle">
 
   <!-- High-Fidelity Compiler Face Animation -->
   <img src="./assets/ravindranadh-compiler-face.gif" onerror="this.src='https://raw.githubusercontent.com/spidy52/spidy52/main/assets/ravindranadh-compiler-face.gif'" width="100%" alt="Ravindranadh" style="border-radius: 12px; box-shadow: 0 0 25px rgba(0, 245, 212, 0.35); border: 1px solid rgba(0, 245, 212, 0.3);" />
@@ -107,26 +104,9 @@ runtime_environment:
 
 ### 📊 Radar & Activity Analytics
 
+<!-- Real Animated GitHub Activity & Telemetry Matrix -->
 <div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <a href="https://github.com/spidy52">
-          <img height="175em" src="https://github-readme-stats.vercel.app/api?username=spidy52&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=ff007f&text_color=c9d1d9" alt="GitHub Stats" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/spidy52">
-          <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=spidy52&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00f5d4&text_color=c9d1d9" alt="Top Languages" />
-        </a>
-      </td>
-    </tr>
-  </table>
-
-  <!-- Streak Stats Card -->
-  <a href="https://github.com/spidy52">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=spidy52&theme=radical&hide_border=true&background=0d1117&ring=00f5d4&fire=ff007f&currStreakLabel=00f5d4" alt="GitHub Streak" />
-  </a>
+  <img src="./assets/github-metrics-matrix.gif" onerror="this.src='https://raw.githubusercontent.com/spidy52/spidy52/main/assets/github-metrics-matrix.gif'" width="100%" alt="GitHub Metrics Matrix" style="border-radius: 10px; margin: 12px 0; box-shadow: 0 0 25px rgba(0, 245, 212, 0.25);" />
 </div>
 
 ---
